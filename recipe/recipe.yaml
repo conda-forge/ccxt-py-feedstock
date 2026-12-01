@@ -1,6 +1,6 @@
 context:
   name: ccxt-py
-  version: "4.5.94"
+  version: "4.5.95"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/ccxt/ccxt-${{ version }}.tar.gz
-  sha256: fbf9658309682d762387dd13c0dd1b28e233b992c54c93b22b766e40e84406bb
+  sha256: 943e598cc4eece6bd0608f39e5a81835a9a21a6723ff9598eb5164c505f1ba26
   patches:
     # - patches/relax-cryptography-pin.patch
     - patches/relax-cffi-pin.patch
