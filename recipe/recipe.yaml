@@ -9,7 +9,7 @@ package:
 source:
   url: https://pypi.org/packages/source/c/ccxt/ccxt-${{ version }}.tar.gz
   sha256: f02c34565c586503ce1f5442b3e56607c1b279de41f956d472a1ed9ad7f469e6
-  patches:
+  # patches:
     # - patches/relax-cffi-pin.patch
 
 build:
