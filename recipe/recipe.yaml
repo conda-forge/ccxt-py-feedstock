@@ -1,6 +1,6 @@
 context:
   name: ccxt-py
-  version: "4.5.97"
+  version: "4.5.98"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/ccxt/ccxt-${{ version }}.tar.gz
-  sha256: f02c34565c586503ce1f5442b3e56607c1b279de41f956d472a1ed9ad7f469e6
+  sha256: 9cb94956072852c22fc823f03c487587a8a0443c0eab43a64284edcb77dced86
   patches:
     - patches/relax-cffi-pin.patch
 
@@ -41,7 +41,7 @@ requirements:
     - setuptools ==83.0.0
     - typing-extensions ==4.16.0
     - urllib3 ==2.8.0
-    - uvloop ==0.22.1
+    - uvloop ==0.23.0
     - yarl ==1.24.2
     - zlib-ng
 
