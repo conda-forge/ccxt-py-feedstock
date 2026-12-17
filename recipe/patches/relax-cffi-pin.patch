@@ -2,6 +2,6 @@
 +++ b/pyproject.toml
 @@ -55,3 +55,3 @@
     "aiohttp-fast-zlib==0.3.0",
--   "zlib-ng==1.0.0",
+-   "zlib-ng==1.1.0",
 +   "zlib-ng",
     # event loop accelerator, installed where supported (no Windows/PyPy wheels);
